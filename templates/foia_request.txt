@@ -1,0 +1,25 @@
+{agency}
+FOIA Request
+
+Subject: {subject}
+Date: {generated_date}
+
+To: {agency} FOIA Office
+Via: {domain}
+
+Dear FOIA Officer,
+
+Pursuant to the Freedom of Information Act, 5 U.S.C. § 552, I request access to and copies of all records related to:
+
+{subject}
+
+Time period: {start_date} to {end_date}
+
+Purpose: {purpose}
+
+Requester: {requester_name}
+
+Please contact me regarding fee waivers or responsive records.
+
+Sincerely,
+{requester_name}

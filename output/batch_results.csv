@@ -1,0 +1,4 @@
+subject,agency,triage,flags
+police surveillance,FBI,redacted|fee_estimate|appeal_rights,"[""redacted"", ""fee_estimate"", ""appeal_rights""]"
+border contracts,CBP,no_records,"[""no_records""]"
+grant pipeline,DOD,full_records,"[""full_records""]"
