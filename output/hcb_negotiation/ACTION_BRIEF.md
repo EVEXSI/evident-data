@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # ACTION BRIEF — HCB Negotiation
 Generated: 2026-10-28
 Execute in this order. No exceptions.

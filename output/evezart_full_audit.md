@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # EvezArt Full Repo Audit — 233 repos
 Generated: 2026-10-27 via authenticated GitHub API (token stored in session, not in this file)
 

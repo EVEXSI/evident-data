@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # HCB Meeting Cheat Sheet — Print This
 Generated: 2026-10-28
 Bring this. Use it silently.

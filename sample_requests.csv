@@ -1,0 +1,9 @@
+id,agency,request_date,status,rows,redactions
+R-1001,Cedar County Clerk,2026-11-20,OPEN,0,0
+R-1002,City of Iowa Falls Police,2026-11-01,OPEN,0,0
+R-1003,Iowa DNR,2026-11-25,RESPONDED,412,18
+R-1004,Marshalltown Public Works,2026-12-01,OPEN,0,0
+R-1005,ISU Facilities,2026-10-15,OPEN,0,0
+R-1006,City of Cedar Rapids,2026-12-05,RESPONDED,96,4
+R-1007,Iowa State Patrol,2026-11-10,WITHDRAWN,0,0
+R-1008,Johnson County Recorder,2026-11-28,OPEN,0,0

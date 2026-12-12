@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # EVEZ-OS — VPS Connection & Health Runbook
 
 ## Prerequisites from this session

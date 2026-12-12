@@ -1,0 +1,10 @@
+Error: Secret command error: evez-email-pw: EMAIL_PASSWORD is still a placeholder. Paste a real Gmail app password into /opt/data/.env.
+
+Suggestions:
+ - Run with --log-level to enable more verbose logs
+scott.eml EXIT:1
+Error: Secret command error: evez-email-pw: EMAIL_PASSWORD is still a placeholder. Paste a real Gmail app password into /opt/data/.env.
+
+Suggestions:
+ - Run with --log-level to enable more verbose logs
+story.eml EXIT:1

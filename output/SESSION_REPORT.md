@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # EVEZ-OS / EVIDENT / EvezArt — Multi-Front Sprint Report
 Generated: 2026-10-28T06:44:17Z
 Auth: GitHub token active (scopes: repo, workflow, admin:org, delete_repo, etc.)

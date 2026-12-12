@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # Contract Red Flags Checklist
 Generated: 2026-10-28
 Use this to evaluate any draft agreement before signing. Any RED item triggers renegotiation or rejection.

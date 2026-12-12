@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # Negotiation Playbook — HCB Sponsorship
 Generated: 2026-10-28
 Basis: HCB's published Corporate Donations Policy + American Press Institute guidelines

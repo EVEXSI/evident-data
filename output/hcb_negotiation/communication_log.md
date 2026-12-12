@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # Communication Log
 Generated: 2026-10-28
 Instruction: Record every interaction with HCB or its representatives in this log.

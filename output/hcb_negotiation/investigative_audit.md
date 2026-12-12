@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # HCB Investigative Audit — Confidential
 Generated: 2026-10-28
 Classification: Negotiation Intelligence — Attorney-Client Privileged

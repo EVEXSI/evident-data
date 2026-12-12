@@ -1,0 +1,21 @@
+From: Steven Crawford-Maggard <fiersteity@gmail.com>
+To: FOIA@scottcountyiowa.gov
+Subject: your 10-business-day clock
+Date: Thu, 10 Dec 2026 05:08:47 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Hello,
+
+Scott County's open records page commits to a response within ten business days and charges /bin/bash.25 a page at ten or more, with a thirty-minute staff-time threshold before a fee applies.
+
+I build a small triage pipeline for records queues. It takes what you already get -- export, inbox, paper log -- and returns due dates, an overdue list with owners, and a redaction log that counts without pretending to be a legal ruling.
+
+Queues usually don't stall because someone disagrees with the law. They stall because nobody can see what's due when.
+
+Send one export and I'll run it. If it's useful, the full build is 0,000 fixed, ten business days.
+
+Steven Crawford-Maggard
+fiersteity@gmail.com
+Iowa
+Reply STOP to opt out.

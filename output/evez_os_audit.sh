@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# (c) 2026 Steven V. Crawford-Maggard / EvezArt
 #!/usr/bin/env bash
 set -euo pipefail
 echo "=== EVEZ-OS Health Audit ==="

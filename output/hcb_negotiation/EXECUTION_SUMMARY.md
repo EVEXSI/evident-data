@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # EXECUTION SUMMARY — HCB Sponsorship Negotiation
 Generated: 2026-10-28
 Status: READY TO EXECUTE

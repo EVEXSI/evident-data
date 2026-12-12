@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # EvezArt GitHub Audit — Public Repos Only
 ## Scraped 2026-10-27 via unauthenticated HTML scrape
 

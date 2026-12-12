@@ -1,0 +1,10 @@
+name,type,city,records_channel,response_commitment,fee_note,source,status
+City of Iowa City,city,Iowa City,JustFOIA portal; City Clerk 319-356-5043,published; fee estimate before work if over $25,"first 30 min staff time free, then $5/15 min staff, $11/15 min IT",icgov.org/government/departments-and-divisions/city-clerk/online-request-for-public-records,unverified-403-bot-or-moved
+City of LeClaire,city,LeClaire,online form or PDF; City Hall 563-289-4242,10 business days; 20 if confidential,not stated,leclaireiowa.gov/412/Public-Records-Requests,source-404-do-not-send
+City of Ames,city,Ames,OpenForms form; email/phone/in person accepted,10 business days; 20 calendar days for confidential determination,not stated,cityofames.org/My-Government/Departments/City-Clerk/Open-Records-Requests,verified-200-2026-12-10
+City of Muscatine,city,Muscatine,Public Records Officer (City Administrator/City Clerk); City Hall 563-264-1550; separate police/fire/public works lines,no clock published,not stated,muscatineiowa.gov/1241/Record-Requests,verified-200-2026-12-10
+Scott County,county,Davenport,FOIA@scottcountyiowa.gov; fillable form,10 business days,$0.25/page at 10+ pages; 30-min staff-time threshold,scottcountyiowa.gov/administration/open-records,unverified-403-bot-or-moved
+Story County,county,Nevada,"c/o Sandra King, sking@storycountyiowa.gov, 515-382-7243",10 business days; 20 calendar days for confidential determination,not stated,storycountyiowa.gov/830/Open-Records-Requests,unverified-521-retry
+Dubuque County,county,Dubuque,policy and form PDFs; courthouse 563-589-1300,no clock published,not stated,dubuquecountyiowa.gov/813/Public-Records-Request,verified-200-2026-12-10
+Dallas County,county,Adel,forms.govos.com (sheriff) and seamlessdocs (general),10 business days; 20 calendar days for confidential determination,staff time over 30 min; copying at cost,dallascountyiowa.gov/263/Open-Records-Request,verified-200-2026-12-10
+Clayton County,county,Elkader,request form and policy PDFs,10 business days; 20 calendar days for confidential determination,not stated,claytoncountyia.gov/resources/open_records,verified-200-2026-12-10
