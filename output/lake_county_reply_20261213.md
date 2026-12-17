@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # Lake County, OH Recorder — first reply to the clerk wave
 
 **Received:** 2026-12-13T23:10:27Z (unread until 2026-12-15 audit)

@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # THE FULFILLMENT LEDGER — 2026-12-15
 
 *Prophecy, per this stack's own definition: "The prophecy becomes a timestamp / That the
