@@ -1,0 +1,19 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
+as-of 2026-12-17 | response window 10 business days
+ID       DUE          FLAG        ROWS  REDACT  AGENCY
+R-1001   2026-12-07   OVERDUE        0       0  Cedar County Clerk
+R-1002   2026-11-16   OVERDUE        0       0  City of Iowa Falls Police
+R-1003   2026-12-10   CLOSED       412      18  Iowa DNR
+R-1004   2026-12-15   OVERDUE        0       0  Marshalltown Public Works
+R-1005   2026-10-29   OVERDUE        0       0  ISU Facilities
+R-1006   2026-12-18   CLOSED        96       4  City of Cedar Rapids
+R-1007   2026-11-25   WITHDRAWN      0       0  Iowa State Patrol
+R-1008   2026-12-11   OVERDUE        0       0  Johnson County Recorder
+
+counts: CLOSED=2, OVERDUE=5, WITHDRAWN=1
+OVERDUE R-1001 due 2026-12-07 - Cedar County Clerk
+OVERDUE R-1002 due 2026-11-16 - City of Iowa Falls Police
+OVERDUE R-1004 due 2026-12-15 - Marshalltown Public Works
+OVERDUE R-1005 due 2026-10-29 - ISU Facilities
+OVERDUE R-1008 due 2026-12-11 - Johnson County Recorder

@@ -1,0 +1,24 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
+% This is the RIPE Database query service.
+% The objects are in RPSL format.
+%
+% The RIPE Database is subject to Terms and Conditions.
+% See https://docs.db.ripe.net/terms-conditions.html
+
+% Note: this output has been filtered.
+%       To receive output for a database update, use the "-B" flag.
+
+% Information related to 'AA44168-RIPE'
+
+role:           AD-Tech
+address:        35 Firs Avenue, London N11 3NE
+nic-hdl:        AA44168-RIPE
+mnt-by:         TECHOFF-MNT
+created:        2024-11-20T12:55:39Z
+last-modified:  2024-11-20T12:55:39Z
+source:         RIPE # Filtered
+
+% This query was served by the RIPE Database Query Service version 1.125 (ABERDEEN)
+
+

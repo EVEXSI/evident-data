@@ -1,0 +1,351 @@
+{
+ "objects": {
+  "object": [
+   {
+    "type": "aut-num",
+    "link": {
+     "type": "locator",
+     "href": "https://rest.db.ripe.net/ripe/aut-num/AS43278"
+    },
+    "source": {
+     "id": "ripe"
+    },
+    "primary-key": {
+     "attribute": [
+      {
+       "name": "aut-num",
+       "value": "AS43278"
+      }
+     ]
+    },
+    "attributes": {
+     "attribute": [
+      {
+       "name": "aut-num",
+       "value": "AS43278"
+      },
+      {
+       "name": "as-name",
+       "value": "CASTLES-AS"
+      },
+      {
+       "name": "descr",
+       "value": "AntiDDoS Protection for your services"
+      },
+      {
+       "name": "descr",
+       "value": "Moscow, Russia"
+      },
+      {
+       "name": "descr",
+       "value": "https://castles.pro"
+      },
+      {
+       "name": "remarks",
+       "value": "========================================="
+      },
+      {
+       "name": "remarks",
+       "value": "AS-SET: AS-CASTLES"
+      },
+      {
+       "name": "remarks",
+       "value": "========================================="
+      },
+      {
+       "name": "remarks",
+       "value": "Routing and peering issue: noc@castles.pro"
+      },
+      {
+       "name": "remarks",
+       "value": "Customer's support: noc@castles.pro"
+      },
+      {
+       "name": "remarks",
+       "value": "Spam abuse: abuse@castles.pro"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/organisation/ORG-CL628-RIPE"
+       },
+       "name": "org",
+       "value": "ORG-CL628-RIPE",
+       "referenced-type": "organisation"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/role/CA10110-RIPE"
+       },
+       "name": "admin-c",
+       "value": "CA10110-RIPE",
+       "referenced-type": "role"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/role/CA10110-RIPE"
+       },
+       "name": "tech-c",
+       "value": "CA10110-RIPE",
+       "referenced-type": "role"
+      },
+      {
+       "name": "remarks",
+       "value": "---------- Upstreams and IX -------------"
+      },
+      {
+       "name": "remarks",
+       "value": "---SELECTEL"
+      },
+      {
+       "name": "import",
+       "value": "from AS49505 accept ANY"
+      },
+      {
+       "name": "export",
+       "value": "to AS49505 announce AS-CASTLES"
+      },
+      {
+       "name": "remarks",
+       "value": "---STORMWALL"
+      },
+      {
+       "name": "import",
+       "value": "from AS59796 accept ANY"
+      },
+      {
+       "name": "export",
+       "value": "to AS59796 announce AS-CASTLES"
+      },
+      {
+       "name": "remarks",
+       "value": "---DATA-IX"
+      },
+      {
+       "name": "import",
+       "value": "from AS50952 accept ANY"
+      },
+      {
+       "name": "export",
+       "value": "to AS50952 announce AS-CASTLES"
+      },
+      {
+       "name": "remarks",
+       "value": "---Global-IX"
+      },
+      {
+       "name": "import",
+       "value": "from AS31500 accept ANY"
+      },
+      {
+       "name": "export",
+       "value": "to AS31500 announce AS-CASTLES"
+      },
+      {
+       "name": "remarks",
+       "value": "---PITER-IX (SPB)"
+      },
+      {
+       "name": "import",
+       "value": "from AS50817 accept ANY"
+      },
+      {
+       "name": "export",
+       "value": "to AS50817 announce AS-CASTLES"
+      },
+      {
+       "name": "remarks",
+       "value": "---PITER-IX (MSK)"
+      },
+      {
+       "name": "import",
+       "value": "from AS49869 accept ANY"
+      },
+      {
+       "name": "export",
+       "value": "to AS49869 announce AS-CASTLES"
+      },
+      {
+       "name": "remarks",
+       "value": "---PITER-IX (HEL)"
+      },
+      {
+       "name": "import",
+       "value": "from AS39607 accept ANY"
+      },
+      {
+       "name": "export",
+       "value": "to AS39607 announce AS-CASTLES"
+      },
+      {
+       "name": "remarks",
+       "value": "---PITER-IX (UA)"
+      },
+      {
+       "name": "import",
+       "value": "from AS61376 accept ANY"
+      },
+      {
+       "name": "export",
+       "value": "to AS61376 announce AS-CASTLES"
+      },
+      {
+       "name": "remarks",
+       "value": "---LANDVPS"
+      },
+      {
+       "name": "import",
+       "value": "from AS216334 accept AS216334"
+      },
+      {
+       "name": "export",
+       "value": "to AS216334 announce ANY"
+      },
+      {
+       "name": "remarks",
+       "value": "---MSK-IX"
+      },
+      {
+       "name": "import",
+       "value": "from AS8631 accept ANY"
+      },
+      {
+       "name": "export",
+       "value": "to AS8631 announce AS-CASTLES"
+      },
+      {
+       "name": "remarks",
+       "value": "---ADMAN"
+      },
+      {
+       "name": "import",
+       "value": "from AS57494 accept ANY"
+      },
+      {
+       "name": "export",
+       "value": "to AS57494 announce AS-CASTLES"
+      },
+      {
+       "name": "remarks",
+       "value": "----VIBEGAMES"
+      },
+      {
+       "name": "import",
+       "value": "from AS48925 accept AS48925"
+      },
+      {
+       "name": "export",
+       "value": "to AS48925 announce ANY"
+      },
+      {
+       "name": "remarks",
+       "value": "----AUROLOGIC"
+      },
+      {
+       "name": "import",
+       "value": "from AS30823 accept ANY"
+      },
+      {
+       "name": "export",
+       "value": "to AS30823 announce AS-CASTLES"
+      },
+      {
+       "name": "remarks",
+       "value": "----FIRSTUNIT"
+      },
+      {
+       "name": "import",
+       "value": "from AS203753 accept AS203753:AS-FIRSTUNIT"
+      },
+      {
+       "name": "export",
+       "value": "to AS203753 announce ANY"
+      },
+      {
+       "name": "remarks",
+       "value": "---CLOUDTRANSIT"
+      },
+      {
+       "name": "import",
+       "value": "from AS199651 accept AS-CLOUDTRANSIT"
+      },
+      {
+       "name": "export",
+       "value": "to AS199651 announce ANY"
+      },
+      {
+       "name": "remarks",
+       "value": "----DINET"
+      },
+      {
+       "name": "import",
+       "value": "from AS12695 accept AS12695"
+      },
+      {
+       "name": "export",
+       "value": "to AS12695 announce ANY"
+      },
+      {
+       "name": "remarks",
+       "value": "-----------------------------------------"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/organisation/ORG-IL934-RIPE"
+       },
+       "name": "sponsoring-org",
+       "value": "ORG-IL934-RIPE",
+       "referenced-type": "organisation"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-END-MNT"
+       },
+       "name": "mnt-by",
+       "value": "RIPE-NCC-END-MNT",
+       "referenced-type": "mntner"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/IP-RIPE"
+       },
+       "name": "mnt-by",
+       "value": "IP-RIPE",
+       "referenced-type": "mntner"
+      },
+      {
+       "name": "status",
+       "value": "ASSIGNED"
+      },
+      {
+       "name": "created",
+       "value": "2018-07-19T12:43:40Z"
+      },
+      {
+       "name": "last-modified",
+       "value": "2026-10-26T09:31:50Z"
+      },
+      {
+       "name": "source",
+       "value": "RIPE"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "terms-and-conditions": {
+  "type": "locator",
+  "href": "https://docs.db.ripe.net/terms-conditions.html"
+ },
+ "version": {
+  "version": "1.125",
+  "timestamp": "2026-11-20T10:19:03Z",
+  "commit-id": "1c96e86"
+ }
+}

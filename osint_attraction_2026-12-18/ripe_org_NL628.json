@@ -1,0 +1,198 @@
+{
+ "objects": {
+  "object": [
+   {
+    "type": "organisation",
+    "link": {
+     "type": "locator",
+     "href": "https://rest.db.ripe.net/ripe/organisation/ORG-NL628-RIPE"
+    },
+    "source": {
+     "id": "ripe"
+    },
+    "primary-key": {
+     "attribute": [
+      {
+       "name": "organisation",
+       "value": "ORG-NL628-RIPE"
+      }
+     ]
+    },
+    "attributes": {
+     "attribute": [
+      {
+       "name": "organisation",
+       "value": "ORG-NL628-RIPE"
+      },
+      {
+       "name": "org-name",
+       "value": "NETSHIELD LTD"
+      },
+      {
+       "name": "country",
+       "value": "GB"
+      },
+      {
+       "name": "reg-nr",
+       "value": "14769288"
+      },
+      {
+       "name": "org-type",
+       "value": "LIR"
+      },
+      {
+       "name": "address",
+       "value": "128 City Road"
+      },
+      {
+       "name": "address",
+       "value": "EC1V 2NX"
+      },
+      {
+       "name": "address",
+       "value": "London"
+      },
+      {
+       "name": "address",
+       "value": "UNITED KINGDOM"
+      },
+      {
+       "name": "phone",
+       "value": "+330766534072"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/role/SHLD5-RIPE"
+       },
+       "name": "admin-c",
+       "value": "SHLD5-RIPE",
+       "referenced-type": "role"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/role/SHLD5-RIPE"
+       },
+       "name": "tech-c",
+       "value": "SHLD5-RIPE",
+       "referenced-type": "role"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/role/SHLD5-RIPE"
+       },
+       "name": "abuse-c",
+       "value": "SHLD5-RIPE",
+       "referenced-type": "role"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/netshield-mnt"
+       },
+       "name": "mnt-ref",
+       "value": "netshield-mnt",
+       "referenced-type": "mntner"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/MNT-NETERRA"
+       },
+       "name": "mnt-ref",
+       "value": "MNT-NETERRA",
+       "referenced-type": "mntner"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/mnt-ru-am-1"
+       },
+       "name": "mnt-ref",
+       "value": "mnt-ru-am-1",
+       "referenced-type": "mntner"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/FREENET-MNT"
+       },
+       "name": "mnt-ref",
+       "value": "FREENET-MNT",
+       "referenced-type": "mntner"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/MNT-DGTL"
+       },
+       "name": "mnt-ref",
+       "value": "MNT-DGTL",
+       "referenced-type": "mntner"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/lir-us-acedatacenter-1-MNT"
+       },
+       "name": "mnt-ref",
+       "value": "lir-us-acedatacenter-1-MNT",
+       "referenced-type": "mntner"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/ALB-MNT"
+       },
+       "name": "mnt-ref",
+       "value": "ALB-MNT",
+       "referenced-type": "mntner"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-HM-MNT"
+       },
+       "name": "mnt-by",
+       "value": "RIPE-NCC-HM-MNT",
+       "referenced-type": "mntner"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/netshield-mnt"
+       },
+       "name": "mnt-by",
+       "value": "netshield-mnt",
+       "referenced-type": "mntner"
+      },
+      {
+       "name": "created",
+       "value": "2024-10-10T17:20:15Z"
+      },
+      {
+       "name": "last-modified",
+       "value": "2026-09-29T15:02:02Z"
+      },
+      {
+       "name": "source",
+       "value": "RIPE",
+       "comment": "Filtered"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "terms-and-conditions": {
+  "type": "locator",
+  "href": "https://docs.db.ripe.net/terms-conditions.html"
+ },
+ "version": {
+  "version": "1.125",
+  "timestamp": "2026-11-20T10:19:03Z",
+  "commit-id": "1c96e86"
+ }
+}

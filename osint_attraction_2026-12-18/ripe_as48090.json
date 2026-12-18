@@ -1,0 +1,146 @@
+{
+ "objects": {
+  "object": [
+   {
+    "type": "aut-num",
+    "link": {
+     "type": "locator",
+     "href": "https://rest.db.ripe.net/ripe/aut-num/AS48090"
+    },
+    "source": {
+     "id": "ripe"
+    },
+    "primary-key": {
+     "attribute": [
+      {
+       "name": "aut-num",
+       "value": "AS48090"
+      }
+     ]
+    },
+    "attributes": {
+     "attribute": [
+      {
+       "name": "aut-num",
+       "value": "AS48090"
+      },
+      {
+       "name": "as-name",
+       "value": "DMZHOST"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/organisation/ORG-TSL73-RIPE"
+       },
+       "name": "org",
+       "value": "ORG-TSL73-RIPE",
+       "referenced-type": "organisation"
+      },
+      {
+       "name": "import",
+       "value": "from AS62380 accept ANY"
+      },
+      {
+       "name": "import",
+       "value": "from AS42397 accept ANY"
+      },
+      {
+       "name": "import",
+       "value": "from AS133398 accept ANY"
+      },
+      {
+       "name": "import",
+       "value": "from AS57717 accept ANY"
+      },
+      {
+       "name": "export",
+       "value": "to AS62380 announce AS48090"
+      },
+      {
+       "name": "export",
+       "value": "to AS42397 announce AS48090"
+      },
+      {
+       "name": "export",
+       "value": "to AS57717 announce AS48090"
+      },
+      {
+       "name": "export",
+       "value": "to AS133398 announce AS48090"
+      },
+      {
+       "name": "import",
+       "value": "from AS39737 accept ANY"
+      },
+      {
+       "name": "export",
+       "value": "to AS39737 announce AS48090"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/role/AA44168-RIPE"
+       },
+       "name": "admin-c",
+       "value": "AA44168-RIPE",
+       "referenced-type": "role"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/role/AA44168-RIPE"
+       },
+       "name": "tech-c",
+       "value": "AA44168-RIPE",
+       "referenced-type": "role"
+      },
+      {
+       "name": "status",
+       "value": "ASSIGNED"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-END-MNT"
+       },
+       "name": "mnt-by",
+       "value": "RIPE-NCC-END-MNT",
+       "referenced-type": "mntner"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/TECHOFF-MNT"
+       },
+       "name": "mnt-by",
+       "value": "TECHOFF-MNT",
+       "referenced-type": "mntner"
+      },
+      {
+       "name": "created",
+       "value": "2019-09-05T08:30:56Z"
+      },
+      {
+       "name": "last-modified",
+       "value": "2026-11-29T17:06:43Z"
+      },
+      {
+       "name": "source",
+       "value": "RIPE"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "terms-and-conditions": {
+  "type": "locator",
+  "href": "https://docs.db.ripe.net/terms-conditions.html"
+ },
+ "version": {
+  "version": "1.125",
+  "timestamp": "2026-11-20T10:19:03Z",
+  "commit-id": "1c96e86"
+ }
+}

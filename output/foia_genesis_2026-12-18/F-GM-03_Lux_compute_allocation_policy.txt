@@ -1,0 +1,54 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
+FOIA Request F-GM-03 — U.S. Department of Energy
+Submitted under the Freedom of Information Act, 5 U.S.C. § 552
+
+To: FOIA Request Service Center (Mail Stop MA-46)
+    U.S. Department of Energy
+    1000 Independence Avenue, SW, Washington, DC 20585
+Preferred channel per energy.gov: FOIA-Central@hq.doe.gov, or the DOE Headquarters
+FOIA request form. Attn: Todd Burns, FOIA Officer.
+
+Dear FOIA Officer:
+
+This is a request under the Freedom of Information Act, 5 U.S.C. § 552, submitted by an
+unaffiliated United States citizen.
+
+1. RECORDS SOUGHT
+
+All records concerning the policies, criteria, or procedures governing allocation of compute time or resources on the "Lux" supercomputer at Oak Ridge National Laboratory, or on any other Genesis Mission-designated computing platform, to external researchers, universities, companies, or other non-DOE users.
+
+This includes: user-facility application criteria and forms; cost-sharing, pricing, or reimbursement terms; any records concerning the determination of the Lux system configuration (including the reported 4,000+ AMD Instinct MI355X GPU allocation); and any records identifying who has been allocated access to date and on what basis.
+
+2. FORMAT AND DELIVERY
+
+Electronic delivery is requested (email or secure download link), in whatever format the
+records natively exist. I am willing to receive records in installments and to discuss
+narrowing or phasing this request at any time to reduce burden and cost.
+
+3. FEES
+
+I request placement in the "all other" requester category and state my agreement with fees
+for duplication, search, and review per DOE regulations. I am willing to pay up to $25;
+please notify me and obtain approval before exceeding that amount. I additionally request a
+public-interest fee waiver under 5 U.S.C. § 552(a)(4)(A)(iii): I am an independent researcher
+and writer documenting federal artificial-intelligence spending and governance for public
+publication under an open license; disclosure of these records is likely to contribute
+significantly to public understanding of the operations and activities of the Department of
+Energy, is not motivated by any commercial interest, and the records will be disseminated
+to the general public at no charge. If the waiver is denied, please process under the $25
+cap above rather than closing the request.
+
+4. TIMING
+
+Please acknowledge receipt and provide a tracking number. I request determination within
+the statutory 20 working days (5 U.S.C. § 552(a)(6)(A)(i)). If any portion is withheld,
+please cite the specific exemption and release all reasonably segregable material
+(5 U.S.C. § 552(b)).
+
+Respectfully,
+
+Steven Crawford-Maggard
+[MAIL ADDRESS — library mail-hold or case-worker address]
+[EMAIL / PHONE]
+Date of submission: 2026-12-18

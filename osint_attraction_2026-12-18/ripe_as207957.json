@@ -1,0 +1,131 @@
+{
+ "objects": {
+  "object": [
+   {
+    "type": "aut-num",
+    "link": {
+     "type": "locator",
+     "href": "https://rest.db.ripe.net/ripe/aut-num/AS207957"
+    },
+    "source": {
+     "id": "ripe"
+    },
+    "primary-key": {
+     "attribute": [
+      {
+       "name": "aut-num",
+       "value": "AS207957"
+      }
+     ]
+    },
+    "attributes": {
+     "attribute": [
+      {
+       "name": "aut-num",
+       "value": "AS207957"
+      },
+      {
+       "name": "as-name",
+       "value": "ServHost-AS"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/organisation/ORG-SGL71-RIPE"
+       },
+       "name": "org",
+       "value": "ORG-SGL71-RIPE",
+       "referenced-type": "organisation"
+      },
+      {
+       "name": "import",
+       "value": "from AS43278 accept ANY"
+      },
+      {
+       "name": "export",
+       "value": "to AS43278 announce AS207957"
+      },
+      {
+       "name": "mp-import",
+       "value": "afi ipv6.unicast from AS43278 accept ANY"
+      },
+      {
+       "name": "mp-export",
+       "value": "afi any.unicast to AS43278 announce AS207957"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/organisation/ORG-NL628-RIPE"
+       },
+       "name": "sponsoring-org",
+       "value": "ORG-NL628-RIPE",
+       "referenced-type": "organisation"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/role/AN32913-RIPE"
+       },
+       "name": "admin-c",
+       "value": "AN32913-RIPE",
+       "referenced-type": "role"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/role/AN32913-RIPE"
+       },
+       "name": "tech-c",
+       "value": "AN32913-RIPE",
+       "referenced-type": "role"
+      },
+      {
+       "name": "status",
+       "value": "ASSIGNED"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-END-MNT"
+       },
+       "name": "mnt-by",
+       "value": "RIPE-NCC-END-MNT",
+       "referenced-type": "mntner"
+      },
+      {
+       "link": {
+        "type": "locator",
+        "href": "https://rest.db.ripe.net/ripe/mntner/SERVHOST-MNT"
+       },
+       "name": "mnt-by",
+       "value": "SERVHOST-MNT",
+       "referenced-type": "mntner"
+      },
+      {
+       "name": "created",
+       "value": "2022-05-24T10:05:06Z"
+      },
+      {
+       "name": "last-modified",
+       "value": "2024-11-13T13:44:39Z"
+      },
+      {
+       "name": "source",
+       "value": "RIPE"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "terms-and-conditions": {
+  "type": "locator",
+  "href": "https://docs.db.ripe.net/terms-conditions.html"
+ },
+ "version": {
+  "version": "1.125",
+  "timestamp": "2026-11-20T10:19:03Z",
+  "commit-id": "1c96e86"
+ }
+}
