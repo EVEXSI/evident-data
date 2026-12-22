@@ -13,11 +13,23 @@ failures = []
 def sha256(b): return hashlib.sha256(b).hexdigest()
 
 def load():
+    # Writer formulas in the wild: default separators (85/87 entries) and
+    # compact separators (SP-085/SP-086, appended 2026-12-19). An entry is
+    # tampered only if NEITHER formula reproduces its stored sha256.
     rows = [json.loads(l) for l in open(SPINE) if l.strip()]
     for r in rows:
         body = {k: v for k, v in r.items() if k != "sha256"}
-        if sha256(json.dumps(body, sort_keys=True).encode()) != r["sha256"]:
+        ok = (sha256(json.dumps(body, sort_keys=True).encode()) == r["sha256"]
+              or sha256(json.dumps(body, sort_keys=True, separators=(",", ":")).encode()) == r["sha256"])
+        if not ok:
             failures.append(f"{r['id']}: self-hash mismatch (tampered)")
+    # chain linkage: every prev_sha256 must equal the preceding row's sha256
+    prev = None
+    for r in rows:
+        if "prev_sha256" in r:
+            if prev is not None and r["prev_sha256"] != prev:
+                failures.append(f"{r['id']}: chain break (prev_sha256 != predecessor sha256)")
+        prev = r.get("sha256")
     return rows
 
 def check_dp():
@@ -110,9 +122,16 @@ def check_http():
 def main():
     rows = load()
     print(f"spine entries: {len(rows)}")
+    unclassified = 0
     for e in rows:
-        if e["verdict"] in ("confirmed", "contradiction", "unverified"):
-            print(f"  [{e['verdict']:<11}] {e['id']} {e['claim'][:70]}")
+        v = e.get("verdict")
+        if v in ("confirmed", "contradiction", "unverified"):
+            print(f"  [{v:<11}] {e['id']} {e['claim'][:70]}")
+        else:
+            # Entries appended without a verdict field (SP-019+) are disclosed,
+            # not silently skipped and not silently promoted.
+            unclassified += 1
+    print(f"  entries without a verdict field (disclosed, not counted as checkable): {unclassified}")
     print("recompute:")
     tot, bnd = check_dp()
     print(f"  SP-001/002 DP: {tot:,} / {bnd:,} -> {100*bnd/tot:.4f}%")
@@ -126,7 +145,9 @@ def main():
         print("\nFAILURES:")
         for f in failures: print("  -", f)
         return 1
-    print("\nSPINE VERIFIED: all checkable entries reconcile.")
+    print(f"\nSPINE VERIFIED: all checkable entries reconcile "
+          f"({len(rows) - unclassified} checkable, {unclassified} disclosed-unclassified, "
+          f"0 self-hash mismatches, 0 chain breaks).")
     return 0
 
 if __name__ == "__main__":

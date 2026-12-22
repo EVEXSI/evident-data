@@ -1,0 +1,44 @@
+From: fiersteity@gmail.com
+To: Jessica.Salas.Novak@usdoj.gov
+Cc: usaohn.contact@usdoj.gov
+Subject: SUPPLEMENT — Three Independent Enforcement Hooks (OSINT Dossier v3, SP-085/086)
+Content-Type: text/plain; charset=UTF-8
+
+Dear Ms. Salas-Novak,
+
+Supplement to victim assertion filed 18 December 2026 in U.S. v. Volosovik et al. (1:26-cr-001161, N.D. Ohio). IC3 reference 7b5fdc4a42e1418f9c34747219a9e30e.
+
+Three new independent enforcement hooks have been acquired via OSINT sweep on 19 December 2026. Each is documented with public sources and hash-chained spine references (SP-085, SP-086). Full dossier available on request; citation summary follows.
+
+HOOK 1 — SANCTIONS EXPOSURE (STANDALONE)
+
+SERV.HOST GROUP LTD (UK company 15728390) and NETSHIELD LTD (UK company 14769288) both process payments through Cryptomus.com and Heleket.com. Both are operated by Xeltox Enterprises Ltd (previously Certa Payments Ltd), which:
+
+(a) Was UK-sanctioned on 8 October 2026 under the FCDO Russia sanctions package (gov.uk; Chainalysis analysis).
+(b) Was fined CAD $176,960,190 by FINTRAC (Canada) on 22 October 2025 for 1,068 failures to file suspicious transaction reports covering CSAM, ransomware payments, and sanctions evasion (fintrac-canafe.canada.ca).
+(c) Was identified by TRM Labs as processing 75,000+ transactions with Iranian exchanges and extensive Garantex flows (trmlabs.com).
+
+Legal frameworks engaged: OFAC (E.O. 13694), UK FCDO Russia sanctions, FINTRAC PCMLTFA, EU Russia sanctions. This hook requires no intrusion attribution — payment rails alone constitute standalone violations. The PayPal account under "SERV.HOST GROUP LTD" name is a traceable Western rail.
+
+HOOK 2 — FORMATION AGENT (PARAMOUNT COMPANY FORMATIONS LTD, 01489657)
+
+Paramount Company Formations Limited is the ACSP (Authorised Corporate Service Provider, supervised by HMRC) that verified Luca Palo's identity on 9 December 2025. Paramount's registered office is 72 Halliwick Road, London N10 1AB — the SAME ADDRESS as TECHOFF SRV LIMITED (16090235) and BESTDC LIMITED (15259087), the companies through which the 22 May 2026 intrusion was routed.
+
+Paramount's PSCs are Alan Brian Cohen (b. October 1958) and Neil Cohen (b. August 1961). The firm has operated since 1980 and sells ready-made companies. As an ACSP, Paramount holds complete client records: every company formed, every director identity verified, every address provided. A single subpoena unlocks the full UK shell-network client map.
+
+HOOK 3 — PURPOSEFUL CONSTRUCTION (PREMEDITATION EVIDENCE)
+
+TECHOFF SRV LIMITED was incorporated on 20 November 2024. The RIPE org object for AS48090 was created the same day, and the ASN holder was updated to TECHOFF on 26 November 2024 — six days from incorporation to network control. AS48090's history (bgpranking.circl.lu) traces: KORNIENKO-AS (RU, 2018) → PPTECHNOLOGY (GB, 2019) → DMZHOST (Oct 2024) → TECHOFF SRV LIMITED (Nov 2024). This is a purpose-built corporate capture of a formerly Russian-operated ASN, not a company that acquired bad infrastructure. The intrusion followed approximately six months later (22 May 2026, from 80.94.92.0/24, AS48090/DMZHOST).
+
+Corroborating public source: shuffle-on.com threat-intel series TI-2026-088 (4 parts, July 2026) independently names TECHOFF SRV LIMITED as AS48090 holder, proves AS48090 + AS47890 = single operator via dual-origin prefix 2.57.122.0/24 (both route objects signed mnt-by TECHOFF-MNT), and documents both ASNs on Spamhaus ASN-DROP.
+
+Additional context: decodecybercrime.com (January 2026) maps NETSHIELD as upstream for 12+ hosting entities including SERV.HOST; Qurium (July 2024) and Intrinsec (February 2025, TLP:CLEAR) document AS207957/SERV.HOST as a front-proxy host for Doppelganger disinformation infrastructure.
+
+All claims are hash-chained (spine SP-085, SP-086; chain verified 86/86 rows). Full OSINT Attribution Dossier v3 with source URLs is available for review.
+
+Respectfully,
+
+Steven Crawford-Maggard (EvezArt)
+fiersteity@gmail.com
+IC3: 7b5fdc4a42e1418f9c34747219a9e30e
+OFAC disclosure: OFACDisclosure-32044

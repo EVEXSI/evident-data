@@ -1,7 +1,9 @@
-<!-- SPDX-License-Identifier: CC-BY-4.0 -->
-<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 3 Russian Nationals Indicted for Running Bulletproof Hosting Network Behind $62 Million Cyberattacks - GBHackers News
+3 Russians indicted for alleged cybercrimes that targeted Northeast Ohioans - News 5 Cleveland WEWS
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
 A Russian “Bulletproof Hosting” Network Kept Ransomware and Phishing Schemes Online, Prosecutors Say - Yahoo
+Akron, Canton targeted in global Russian cyber scheme, feds say - Akron Beacon Journal
 Alleged Russian cybercriminals indicted in Ohio helped conceal ransomware gangs: FBI Cleveland - FOX 8 News
 Allies target ‘bulletproof-hosting’ networks in coordinated sanctions blitz - ICLG
 Authorities in Cleveland make 'significant announcement' involving international cybercrime network: Ohio among 21 state
@@ -25,8 +27,10 @@ US charges alleged operators of Russian bulletproof hosting service - BleepingCo
 US cracks down on Russian bulletproof hosting services enabling cybercrime - Elliptic
 US unseals indictment against alleged operators of Russian bulletproof hosting service - The Record from Recorded Future
 US, Australia, and UK Sanction Russian Cybercrime Infrastructure Supporting Ransomware - TRM Labs
+US, UK and Australia sanction Russian cyber firms over ransomware links - Cyprus Mail
 US, UK and Australia sanction Russian cyber firms over ransomware links - Reuters
 US, UK, Australia Sanction Russia-Based Cybercrime Hosting Firms - Organized Crime and Corruption Reporting Project | OC
 US, UK, Australia impose sanctions on Russian bulletproof hosting provider - SC Media
+US, UK, Australia sanction Lockbit gang’s hosting provider - The Register
 US, UK, and Australia sanction Russian ‘bulletproof’ web host used in ransomware attacks - TechCrunch
 US, allies sanction Russian bulletproof hosting services for ransomware support - The Record from Recorded Future News

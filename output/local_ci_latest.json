@@ -1,0 +1,9 @@
+{
+ "ts": "2026-12-22T06:30:46+00:00",
+ "healthy": true,
+ "py_files_scanned": 57,
+ "py_failures": [],
+ "spine_exit": 0,
+ "spine_last_line": "SPINE VERIFIED: all checkable entries reconcile (18 checkable, 71 disclosed-unclassified, 0 self-hash mismatches, 0 chain breaks).",
+ "note": "GitHub Actions blocked account-wide (GITHUB_ACTIONS_FIX.md); this mirror is the interim CI signal"
+}
